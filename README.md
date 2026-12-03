@@ -19,7 +19,7 @@ Repositorio del artículo de revisión sistemática del curso **PETI SI-988**, E
 | 3. Búsqueda | Terminada: Scopus, IEEE Xplore, ACM Digital Library y arXiv, 03/12/2026 (1416 registros; 1155 sin duplicados) |
 | 4. Selección | Preselección por IA terminada; cribado por dos revisores en curso |
 | 5. Extracción y riesgo de sesgo | Plantillas listas |
-| 6. Síntesis | Pendiente |
+| 6. Síntesis | Completada |
 | 7. Redacción | Borrador en `06-manuscrito/` |
 | 8. Auditoría | Informe parcial en `09-auditoria/` |
 
