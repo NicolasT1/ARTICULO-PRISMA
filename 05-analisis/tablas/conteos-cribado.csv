@@ -1,0 +1,17 @@
+fase,concepto,n
+identificacion,Scopus,532
+identificacion,IEEE Xplore,265
+identificacion,ACM Digital Library,445
+identificacion,arXiv,174
+identificacion,total identificados,1416
+identificacion,duplicados eliminados,261
+cribado,registros cribados por titulo y resumen,1155
+cribado,pasan 1a pasada IA,234
+cribado,pasan 2a pasada IA,207
+cribado,excluidos CI1 no empirico primario,125
+cribado,excluidos CI2 no es IAG en desarrollo de software,244
+cribado,excluidos CE3 otra version de un estudio,1
+cribado,excluidos CE4 centrado en el modelo,41
+cribado,excluidos CE5 tecnica o herramienta nueva,280
+cribado,excluidos CE6 sin participantes humanos,257
+cribado,total excluidos,948

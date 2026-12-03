@@ -1,0 +1,2 @@
+diagrama-prisma.png: diagrama de flujo PRISMA 2020 con los conteos reales de identificación y cribado (búsqueda del 3/12/2026). Las fases de recuperación, texto completo e incluidos figuran como "pendiente" hasta terminar esa evaluación.
+checklist-prisma.xlsx: lista de verificación PRISMA 2020 con la ubicación de cada ítem en el artículo.
